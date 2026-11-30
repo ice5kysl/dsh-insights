@@ -1,77 +1,77 @@
-# DSH 插件生态周报 · 2026-W47（2026/11/16～2026/11/22）
+# DSH 插件生态周报 · 2026-W48（2026/11/23～2026/11/29）
 
-> 数据快照 2026-11-23 · 由 DSH Insights（DeepSeek Harness 全景观察站 · dsh-insights.com）自动整理 · 开源：[dsh-insights](https://github.com/ice5kysl/dsh-insights)
+> 数据快照 2026-11-30 · 由 DSH Insights（DeepSeek Harness 全景观察站 · dsh-insights.com）自动整理 · 开源：[dsh-insights](https://github.com/ice5kysl/dsh-insights)
 
 ## 编者按
 
-- **高星新品卡在发布关** alchaincyf 的 nuwa-skill（38820 星）与 huashu-design（30450 星）均 npm=false，且进入 newAuthors；关注已起量，未发 npm 会把安装转化挡在门外。
-- **purge 赛道出现复刻潮** kingcharleslzy-ai/dsh-purge 以 11673 星进入 addedTop，YuJunZhiXue/dsh-purge 从 4584 升至 15339，mmparko/dsh-purge 从 0 升至 5805；同名清理插件靠复刻抢量，差异化不足会被迅速稀释。
-- **市场入口成为分发基建** dsh-market/dsh-market 星数从 6169 升至 13244、周下载 270421，且 dsh-v0.2.3-alpha.1 支持添加 Git 仓库作为插件来源；入口价值上升，作者需要把仓库可发现性当作发布的一部分。
-- **缺模块拖累安装成功率** crashTop 三条均为 module-missing，涉及 dsh-workspace-kit、@wishp3/dsh-cite、dsh-token-usage；计数虽低，但问题集中在依赖打包，首装体验最易受损。
-- **免费模型插件吸走注意力** Ebony-Vinyl/dsh-our-free-model 从 8876 升至 84054 且 published=true；用户对成本敏感，但高星不等于长期维护，需看发布与更新。
-本周基调：高星新作与市场入口正在吸走注意力，但发布完整性和依赖可靠性决定它们能否转化为可用供给。
+- **头部转化能力拉开差距**：Ebony-Vinyl/dsh-our-free-model 从 8876 涨至 90667 且已发布，说明高星项目能把曝光转成可安装资产，并与未发布高星项目形成分水岭。
+- **高星未发布是明显缺口**：alchaincyf 的 nuwa-skill（39325 星）与 huashu-design（31237 星）均 npm:false，作者又进入 newAuthors，意味着新作者先靠话题获星，但安装链路尚未闭合。
+- **同名清理论插件开始拥挤**：YuJunZhiXue/dsh-purge 升至 15339、mmparko/dsh-purge 从 0 到 6251，kingcharleslzy-ai/dsh-purge 新增 13761，用户选择成本和维护分化会同步上升。
+- **breaking 集中在前沿能力**：dsh-v0.2.3-alpha.3 加入语音输入云端识别、alpha.1 支持 Git 仓库作为插件来源，功能放开越明显，兼容诊断和安全审查越应前置。
+- **高分零曝光值得提前卡位**：SenmuuuuW/dsh-whale-report 得分100、omdsh-dev/DSH-better-sidebar 等95但 stars 0，说明评分可先于流量暴露低曝光工具，编辑和作者都应关注其后续转化。
+本周基调：新增供给与头部虹吸并行，未发布高星项目和 breaking 前沿能力共同放大“先诊断、再安装”的需求。
 
 ## 本周洞察
 
-- dsh-v0.2.3-alpha.1 是本周发布列表中唯一 breaking 版本，开放 Git 仓库作为插件来源并支持私有仓库浏览安装；这会把插件分发从 npm 单通道扩展到仓库直连，也让权限与来源可信度成为新的安装前置条件。
-- gems 里 SenmuuuuW/dsh-whale-report 拿到 100 分，另有四款 95 分插件 stars 仍为 0；评分与热度脱节意味着生态还有一批未被发现的优质供给，用户选型应给低星高分插件试装机会。
-- crashTop 三条均为 module-missing，分别指向 dsh-workspace-kit、@wishp3/dsh-cite、dsh-token-usage；这类问题不是功能 bug 而是依赖完整性缺口，会直接打断首次安装。
-- newAuthors 中 alchaincyf 同时贡献 nuwa-skill（38820 星）和 huashu-design（30450 星），但两者 npm=false；新作者势能已形成，发布动作滞后会让新增流量停留在收藏层。
+- Ebony-Vinyl/dsh-our-free-model 从 8876 升至 90667，Ebony-Vinyl 同时进入 newAuthors，说明头部爆款能把新作者直接推入生态中心，但也会加剧流量向单一项目集中。
+- alchaincyf 以 nuwa-skill（39325 星）和 huashu-design（31237 星）进入新增榜且均 npm:false，表明“高星未发布”是新作者冷启动的典型路径，后续能否发布 npm 将决定其生态留存。
+- dsh-v0.2.3-alpha.3 和 alpha.1 均标记 breaking，分别引入语音输入云端识别与 Git 仓库插件来源，意味着前沿能力开放会同步抬高插件兼容、权限与安全审查门槛。
+- gems 中 SenmuuuuW/dsh-whale-report 得分100、stars 0，说明评分能发现零曝光优质工具；crashTop 里 dsh-workspace-kit 出现 module-missing（count 1），则提示低曝光工具也要先补齐依赖完整性。
 
 ## 行动建议
 
-- **给插件用户**：升级 dsh-v0.2.3-alpha.1 前，先备份插件组合并确认是否有私有 Git 仓库来源；该版本为 breaking，安装后优先验证 dsh-workspace-kit、@wishp3/dsh-cite、dsh-token-usage 是否出现 module-missing。
-- **给插件用户**：选型时先试 gems 中 95–100 分但 stars 为 0 的插件（如 dsh-whale-report、dsh-cost-meter、dsh-agent-teams）；高星但 npm=false 的 nuwa-skill、huashu-design 暂不宜直接作为依赖。
-- **给插件作者**：高星仓库尽快发 npm：alchaincyf/nuwa-skill（38820 星）、huashu-design（30450 星）与 kingcharleslzy-ai/dsh-purge（11673 星）均 npm=false；先补齐安装入口，再谈留存。
-- **给插件作者**：发布前做依赖完整性检查：本周 crashTop 全部为 module-missing，涉及 dsh-workspace-kit、@wishp3/dsh-cite、dsh-token-usage；在元数据中声明兼容范围并验证打包产物，避免首装即崩。
+- **给插件用户**：升级 dsh-v0.2.3-alpha.3 前先用 dsh-why 诊断当前插件组合，重点排查 module-missing（如 dsh-workspace-kit），再决定是否启用语音输入云端识别。
+- **给插件用户**：优先试用 gems 中高分的 dsh-whale-report（100）、dsh-cost-meter（95）等零曝光工具，但先确认依赖完整；侧栏需求可对比 DSH-better-sidebar。
+- **给插件作者**：高星未发布作者如 alchaincyf 应尽快把 nuwa-skill、huashu-design 发布到 npm，并声明 engines.dsh，避免流量停在收藏层。
+- **给插件作者**：同名 dsh-purge 竞争已拥挤，kingcharleslzy-ai、YuJunZhiXue、mmparko 需用差异化定位和兼容声明区分；可参考 gems 的侧栏、成本、状态方向补齐依赖完整性。
 
 > 深度分析见《DSH 生态洞察》长报告：https://dsh-insights.com/insights/?utm_source=weekly&utm_medium=site
 
 ## 本期速览
 
-- 权威插件 **27651** 个（通过 dsh.bundle manifest 校验；另有 7241 个被拒/噪声分桶）
-- 近 7 天活跃 12.1%（30 天 48.2%）· 可过收录门禁（仓库≥1天）98%
-- npm 发布率 44.3%（已发布 12250 / 版本滞后 6091）
-- 中英/双语文档率 47.9% · 平均质量分 73.9（S+A 4.8%）
-- curated 收录覆盖 4.2%（1152 个已进 awesome/imsai）
-- npm 周下载样本 Top 15 合计 8081658
-- LLM 能力标注进度：1823/27651
+- 权威插件 **29057** 个（通过 dsh.bundle manifest 校验；另有 7418 个被拒/噪声分桶）
+- 近 7 天活跃 9.6%（30 天 43.6%）· 可过收录门禁（仓库≥1天）98%
+- npm 发布率 44.8%（已发布 13029 / 版本滞后 6329）
+- 中英/双语文档率 47.9% · 平均质量分 73.7（S+A 4.7%）
+- curated 收录覆盖 3.9%（1136 个已进 awesome/imsai）
+- npm 周下载样本 Top 15 合计 7384200
+- LLM 能力标注进度：1823/29057
 
 ## 官方动态（dsh × DeepSeek 平台）
 
-- dsh 官方仓库 ★285,669 · 最近 push 2026-11-22
-- npm dist-tags：next=0.2.2-rc.5 · latest=0.2.2-rc.5 · alpha=0.2.3-alpha.2
-- 最新 release：dsh-v0.2.3-alpha.2（pre-release · 2026-11-22）
+- dsh 官方仓库 ★288,839 · 最近 push 2026-11-28
+- npm dist-tags：next=0.2.2-rc.5 · latest=0.2.2-rc.5 · alpha=0.2.3-alpha.3
+- 最新 release：dsh-v0.2.3-alpha.3（pre-release · 2026-11-28 · 含 breaking 说明）
 - 最近 8 个 release 中 4 个含 breaking/迁移关键词——升级前请核对 releases 说明
-- rc 兼容信号：latest=0.2.2-rc.1；已探测 8894 个 npm 插件，仅 2228 个声明 engines.dsh（声明率过低，雷达走 v1 API 符号路线）
-- DeepSeek 平台：DeepSeek-V3 ★104,893 · v1.0.0；DeepSeek-R1 ★92,062 · v1.0.0；awesome-deepseek-integration ★40,002；DeepInfer ★26,325；DeepSeek-Coder ★24,396；dsh-superagent-prototype ★24,261；DeepSeek-OCR ★24,187；Janus ★17,775
+- rc 兼容信号：latest=0.2.2-rc.5；已探测 9883 个 npm 插件，仅 2759 个声明 engines.dsh（声明率过低，雷达走 v1 API 符号路线）
+- DeepSeek 平台：DeepSeek-V3 ★104,945 · v1.0.0；DeepSeek-R1 ★92,058 · v1.0.0；awesome-deepseek-integration ★40,080；DeepInfer ★26,447；dsh-superagent-prototype ★24,831；DeepSeek-Coder ★24,413；DeepSeek-OCR ★24,203；Janus ★17,776
 - 详见站点「动态」页：https://dsh-insights.com/dynamics/
 
 ## 增长与榜单
 
 | 仓库 | ★ | npm | 中/双语 |
 |---|---|---|---|
-| Ebony-Vinyl/dsh-our-free-model | 84054 | ✓ | ✓ |
-| alchaincyf/nuwa-skill | 38820 | — | ✓ |
-| alchaincyf/huashu-design | 30450 | — | ✓ |
+| Ebony-Vinyl/dsh-our-free-model | 90667 | ✓ | ✓ |
+| alchaincyf/nuwa-skill | 39325 | — | ✓ |
+| alchaincyf/huashu-design | 31237 | — | ✓ |
 | YuJunZhiXue/dsh-purge | 15339 | ✓ | ✓ |
-| dsh-market/dsh-market | 13244 | ✓ | ✓ |
-| kingcharleslzy-ai/dsh-purge | 11673 | — | ✓ |
-| zhu1090093659/dsh-web | 10594 | ✓ | ✓ |
-| superdesigndev/treg | 8749 | — | — |
+| dsh-market/dsh-market | 13802 | ✓ | ✓ |
+| kingcharleslzy-ai/dsh-purge | 13761 | — | ✓ |
+| zhu1090093659/dsh-web | 10687 | ✓ | ✓ |
+| superdesigndev/treg | 9919 | — | — |
 
 ### 周下载 Top 10（已发布样本）
 
-- ranxianglei/billion-context：**1189554**/周
-- sunyuhuirong/deepseek-account：**504456**/周
-- dsh-market/dsh-market：**270421**/周
-- lijiaqi-AI-Product-Manager/dsh-agent-compare：**178116**/周
-- helloHub1212/dsh-windows-mcp：**175836**/周
-- WNLUO/dsh-mobile-plugin：**147988**/周
-- bowenliang123/dsh-context：**114669**/周
-- JHboy203/dsh-plugin-catalog：**95306**/周
-- flymysql/dsh-remote：**92515**/周
-- omdsh-dev/DSH-better-sidebar：**82697**/周
+- sunyuhuirong/deepseek-account：**588930**/周
+- ranxianglei/billion-context：**547867**/周
+- WNLUO/dsh-mobile-plugin：**314648**/周
+- dsh-market/dsh-market：**245880**/周
+- flymysql/dsh-remote：**148499**/周
+- lijiaqi-AI-Product-Manager/dsh-agent-compare：**115282**/周
+- bowenliang123/dsh-context：**106193**/周
+- JHboy203/dsh-plugin-catalog：**81409**/周
+- drscrewdriver/dsh-prime-memory：**71869**/周
+- omdsh-dev/DSH-better-sidebar：**70165**/周
 
 ### 仓库领先、尚未发布 Top 5（作者已改版本号，npm 上还没有）
 
@@ -83,30 +83,30 @@
 
 ### npm 领先仓库 Top 5（发布版比默认分支 package.json 新）
 
-- dsh-market/dsh-market：仓库 1.43.0 → npm 1.80.0
+- dsh-market/dsh-market：仓库 1.43.0 → npm 1.85.1
 - elysia395/dsh-wallpaper-engine：仓库 0.7.0 → npm 1.4.3
 - MeteorNOX/DeepSeek-Balance-Whale-Widget：仓库 0.2.10 → npm 0.4.2
-- bowenliang123/dsh-context：仓库 0.42.0 → npm 0.87.1
+- bowenliang123/dsh-context：仓库 0.42.0 → npm 0.88.0
 - ranxianglei/billion-context：仓库 0.1.131 → npm 0.1.184
 
 ## 信号与观察（启发式）
 
-- 质量两级分化仍在：A 级 1085 个 vs D 级 3225 个（C 级是主体 10626），生态"能跑但文档/发布不齐"的中段插件占比最高。
-- 功能分类上「其它」最拥挤（9178 个），「文件浏览/预览」紧随其后——新插件建议差异化而非堆同质功能。
-- 65 个插件没有 README、15401 个未发布 npm：这是最容易的"入门级改进"，也最影响被收录。
-- curated 收录仍集中于少数头部（1152/27651），未收录中不少质量 A/B —— 详见站内「优质未收录」榜。
-- 本周新增 12134 / 消失 0，见文末「本周快照 Diff」。
+- 质量两级分化仍在：A 级 1113 个 vs D 级 3430 个（C 级是主体 11411），生态"能跑但文档/发布不齐"的中段插件占比最高。
+- 功能分类上「其它」最拥挤（9627 个），「文件浏览/预览」紧随其后——新插件建议差异化而非堆同质功能。
+- 66 个插件没有 README、16028 个未发布 npm：这是最容易的"入门级改进"，也最影响被收录。
+- curated 收录仍集中于少数头部（1136/29057），未收录中不少质量 A/B —— 详见站内「优质未收录」榜。
+- 本周新增 13540 / 消失 0，见文末「本周快照 Diff」。
 
 ## 优质未收录 · 建议收录（Top 8，供作者与目录维护者）
 
-- zhz8888/dsh-android-emulator-helper（A，★2，周下载 993）
-- zhz8888/dsh-ios-simulator-helper（A，★3，周下载 859）
-- GallenShao/dsh-faster-compress（A，★1，周下载 384）
-- zhuweiyou/dsh-holdem（A，★1，周下载 105）
-- REALOIYO/dsh-qwenwork-connector（A，★4，周下载 519）
-- railgun20001/dsh-session-row-actions（A，★0，周下载 236）
-- xymy666/dsh-cache-probe（A，★0，周下载 254）
-- xiaoxin3309/dsh-backup-rescue（A，★0，周下载 162）
+- BillCx330/dsh-plugin-notify-sounds（A，★41，周下载 1187）
+- zhz8888/dsh-android-emulator-helper（A，★2，周下载 528）
+- zhz8888/dsh-ios-simulator-helper（A，★3，周下载 390）
+- zhuweiyou/dsh-holdem（A，★1，周下载 128）
+- REALOIYO/dsh-qwenwork-connector（A，★5，周下载 338）
+- railgun20001/dsh-session-row-actions（A，★0，周下载 207）
+- xymy666/dsh-cache-probe（A，★0，周下载 239）
+- xiaoxin3309/dsh-backup-rescue（A，★0，周下载 126）
 
 ## 本期动作 & 社区行动
 
@@ -118,37 +118,37 @@
 
 ## 本周快照 Diff（基线 2026-10-15）
 
-- 当前权威插件：**27651**（基线 15517 · 2026-10-15）
-- 新增 12134 · 消失 0
+- 当前权威插件：**29057**（基线 15517 · 2026-10-15）
+- 新增 13540 · 消失 0
 
 ### 新增（Top 15，按 ★）
-- alchaincyf/nuwa-skill ★38820
-- alchaincyf/huashu-design ★30450
-- kingcharleslzy-ai/dsh-purge ★11673
-- QingYunA/answer-me-with-html ★6604
-- Ebony-Vinyl/EAC-design-world ★1811 (npm ✓)
-- woniuniuniu/dsh-media-desk ★1658
-- c1overzz/dsh-bili-scroll ★1467 (npm ✓)
-- op7418/dsh-guizang-design ★1025 (npm ✓)
-- Alice-Marx/dsh-model-router ★1014 (npm ✓)
-- keli-wen/agy-staff ★910
-- 6shenhonghong9/dsh-startup-screen ★872
-- CallMeGuLab/dsh-purge-safe ★821
-- ZSeven-W/dsh-game-studio ★819 (npm ✓)
-- SAOS-3624/dsh-see-now ★740 (npm ✓)
-- aureth-labs/dsh-aurabot-qq ★719
+- alchaincyf/nuwa-skill ★39325
+- alchaincyf/huashu-design ★31237
+- kingcharleslzy-ai/dsh-purge ★13761
+- QingYunA/answer-me-with-html ★6716
+- oneclickvirt/ecs ★2522 (npm ✓)
+- Ebony-Vinyl/EAC-design-world ★1965 (npm ✓)
+- woniuniuniu/dsh-media-desk ★1776
+- c1overzz/dsh-bili-scroll ★1484 (npm ✓)
+- Minglink/dsh-jailbreak-workflow ★1311
+- CallMeGuLab/dsh-purge-safe ★1189
+- op7418/dsh-guizang-design ★1112 (npm ✓)
+- Alice-Marx/dsh-model-router ★1025 (npm ✓)
+- ZSeven-W/dsh-game-studio ★1009 (npm ✓)
+- keli-wen/agy-staff ★943
+- 6shenhonghong9/dsh-startup-screen ★888
 
 ### star 涨幅榜（同基线）
-- Ebony-Vinyl/dsh-our-free-model：8876 → 84054（+75178）
+- Ebony-Vinyl/dsh-our-free-model：8876 → 90667（+81791）
 - YuJunZhiXue/dsh-purge：4584 → 15339（+10755）
-- dsh-market/dsh-market：6169 → 13244（+7075）
-- elysia395/dsh-wallpaper-engine：1020 → 7892（+6872）
-- mmparko/dsh-purge：0 → 5805（+5805）
-- T-Auto/dsh-ops：371 → 5977（+5606）
+- dsh-market/dsh-market：6169 → 13802（+7633）
+- elysia395/dsh-wallpaper-engine：1020 → 8437（+7417）
+- mmparko/dsh-purge：0 → 6251（+6251）
+- T-Auto/dsh-ops：371 → 6073（+5702）
+- superdesigndev/treg：4986 → 9919（+4933）
 - ranxianglei/billion-context：901 → 5170（+4269）
-- superdesigndev/treg：4986 → 8749（+3763）
-- bowenliang123/dsh-context：1995 → 5422（+3427）
-- liguobao/ds-harness-remote：308 → 3570（+3262）
+- liguobao/ds-harness-remote：308 → 3996（+3688）
+- bowenliang123/dsh-context：1995 → 5604（+3609）
 
 ---
 

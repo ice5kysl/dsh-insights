@@ -1,52 +1,52 @@
 # dsh 插件生态快照分析报告
 
-> 权威集 29057 个插件 · 生成于 2026-11-23 · 由 DSH Insights 管线生成
+> 权威集 29057 个插件 · 生成于 2026-11-30 · 由 DSH Insights 管线生成
 
 ## 总览
 - 权威集规模：**29057**
-- 近 7 天活跃：4272（14.7%）· 近 30 天：14498（49.9%）
-- 仓库年龄 ≥ 1 天（可过收录门禁）：28500（98.1%）
+- 近 7 天活跃：2804（9.6%）· 近 30 天：12659（43.6%）
+- 仓库年龄 ≥ 1 天（可过收录门禁）：28476（98%）
 
 ## 发布与文档
-- npm 已发布 13005 / 未发布 16052 / 已发布但版本滞后 6253
+- npm 已发布 13029 / 未发布 16028 / 已发布但版本滞后 6329
 - 有 README 28991 · 中英双语/中文 13920 · 中文 README 文件 1869 · 无 README 66
 - lib/index.js 12634 · lib/client.js 8870 · 双产物 7711
 
 ## 收录渠道（curated 覆盖）
-- awesome-dsh-plugin 824 · imsai 368 · 至少一个渠道 1183（4.1%） · 未收录 27874
+- awesome-dsh-plugin 791 · imsai 354 · 至少一个渠道 1136（3.9%） · 未收录 27921
 
 ## 优质未收录 · 建议收录（Top 15）
-- zhz8888/dsh-android-emulator-helper A · 周下载 993
-- zhz8888/dsh-ios-simulator-helper A · 周下载 859
-- GallenShao/dsh-faster-compress A · 周下载 384
-- zhuweiyou/dsh-holdem A · 周下载 105
-- REALOIYO/dsh-qwenwork-connector A · 周下载 519
-- railgun20001/dsh-session-row-actions A · 周下载 236
-- xymy666/dsh-cache-probe A · 周下载 254
-- xiaoxin3309/dsh-backup-rescue A · 周下载 162
-- liuhange789/dsh-toolgate-plus A · 周下载 103
-- REALOIYO/dsh-deepai-connector A · 周下载 566
-- tianweichao/dsh-learnharness A · 周下载 176
-- factyy163/dsh-theme-paper-warm A · 周下载 408
+- BillCx330/dsh-plugin-notify-sounds A · 周下载 1187
+- zhz8888/dsh-android-emulator-helper A · 周下载 528
+- zhz8888/dsh-ios-simulator-helper A · 周下载 390
+- zhuweiyou/dsh-holdem A · 周下载 128
+- REALOIYO/dsh-qwenwork-connector A · 周下载 338
+- railgun20001/dsh-session-row-actions A · 周下载 207
+- xymy666/dsh-cache-probe A · 周下载 239
+- xiaoxin3309/dsh-backup-rescue A · 周下载 126
+- liuhange789/dsh-toolgate-plus A · 周下载 293
+- REALOIYO/dsh-deepai-connector A · 周下载 173
+- tianweichao/dsh-learnharness A · 周下载 142
+- factyy163/dsh-theme-paper-warm A · 周下载 226
 - liuhange789/dsh-clinic-intake A
-- liuhange789/dsh-sop-runner A
-- csyangwen/dsh-memory-evolve A · 周下载 6429
+- liuhange789/dsh-sop-runner A · 周下载 207
+- saya-ch/dsh-mobile A · 周下载 8495
 
 ## npm 周下载 Top 10
-- ranxianglei/billion-context：1189554
-- sunyuhuirong/deepseek-account：504456
-- dsh-market/dsh-market：270421
-- lijiaqi-AI-Product-Manager/dsh-agent-compare：178116
-- helloHub1212/dsh-windows-mcp：175836
-- WNLUO/dsh-mobile-plugin：147988
-- bowenliang123/dsh-context：114669
-- JHboy203/dsh-plugin-catalog：95306
-- flymysql/dsh-remote：92515
-- omdsh-dev/DSH-better-sidebar：82697
+- sunyuhuirong/deepseek-account：588930
+- ranxianglei/billion-context：547867
+- WNLUO/dsh-mobile-plugin：314648
+- dsh-market/dsh-market：245880
+- flymysql/dsh-remote：148499
+- lijiaqi-AI-Product-Manager/dsh-agent-compare：115282
+- bowenliang123/dsh-context：106193
+- JHboy203/dsh-plugin-catalog：81409
+- drscrewdriver/dsh-prime-memory：71869
+- omdsh-dev/DSH-better-sidebar：70165
 
 ## 质量评分（启发式）
-- 平均分 74.1 · S+A 占比 5.1%（值得优先看；A+B 49.8%）
-- S 271 · A 1222 · B 13260 · C 11044 · D 3260
+- 平均分 73.7 · S+A 占比 4.7%（值得优先看；A+B 48.1%）
+- S 241 · A 1113 · B 12862 · C 11411 · D 3430
 
 ## 功能分类（启发式 Top 12）
 - 其它：9627
@@ -88,46 +88,46 @@
 - 2026-11：6963
 
 ## Top topics
-- `dsh-plugin` × 28302
-- `deepseek-harness` × 20198
-- `dsh` × 13456
-- `cordis` × 3139
-- `deepseek` × 2886
-- `dsh-plugins` × 2271
-- `plugin` × 1806
-- `ai-agent` × 989
-- `mcp` × 907
-- `typescript` × 875
-- `deepseek-harness-plugin` × 861
-- `dsh-plugin-market` × 823
+- `dsh-plugin` × 28277
+- `deepseek-harness` × 20205
+- `dsh` × 13472
+- `cordis` × 3144
+- `deepseek` × 2910
+- `dsh-plugins` × 2274
+- `plugin` × 1812
+- `ai-agent` × 995
+- `mcp` × 913
+- `typescript` × 880
+- `deepseek-harness-plugin` × 863
+- `dsh-plugin-market` × 826
 
 ## Star 榜前 10
 | repo | ★ | npm | 中文/双语 |
 |---|---|---|---|
-| Ebony-Vinyl/dsh-our-free-model | 84054 | ✅ | ✅ |
-| alchaincyf/nuwa-skill | 38820 | — | ✅ |
-| alchaincyf/huashu-design | 30450 | — | ✅ |
+| Ebony-Vinyl/dsh-our-free-model | 90667 | ✅ | ✅ |
+| alchaincyf/nuwa-skill | 39325 | — | ✅ |
+| alchaincyf/huashu-design | 31237 | — | ✅ |
 | YuJunZhiXue/dsh-purge | 15339 | ✅ | ✅ |
-| dsh-market/dsh-market | 13244 | ✅ | ✅ |
-| kingcharleslzy-ai/dsh-purge | 11673 | — | ✅ |
-| zhu1090093659/dsh-web | 10594 | ✅ | ✅ |
-| superdesigndev/treg | 8749 | — | — |
-| elysia395/dsh-wallpaper-engine | 7892 | ✅ | — |
-| MeteorNOX/DeepSeek-Balance-Whale-Widget | 7426 | ✅ | ✅ |
+| dsh-market/dsh-market | 13802 | ✅ | ✅ |
+| kingcharleslzy-ai/dsh-purge | 13761 | — | ✅ |
+| zhu1090093659/dsh-web | 10687 | ✅ | ✅ |
+| superdesigndev/treg | 9919 | — | — |
+| elysia395/dsh-wallpaper-engine | 8437 | ✅ | — |
+| MeteorNOX/DeepSeek-Balance-Whale-Widget | 7502 | ✅ | ✅ |
 
 ## npm 版本滞后榜（仓库新于发布）
 | repo | ★ | 仓库版本 → npm |
 |---|---|---|
 | YuJunZhiXue/dsh-purge | 15339 | 1.3.3 → 0.0.0-stage |
-| dsh-market/dsh-market | 13244 | 1.43.0 → 1.80.0 |
-| zhu1090093659/dsh-web | 10594 | 0.1.1 → 0.0.1 |
-| elysia395/dsh-wallpaper-engine | 7892 | 0.7.0 → 1.4.3 |
-| MeteorNOX/DeepSeek-Balance-Whale-Widget | 7426 | 0.2.10 → 0.4.2 |
-| bowenliang123/dsh-context | 5422 | 0.42.0 → 0.87.1 |
+| dsh-market/dsh-market | 13802 | 1.43.0 → 1.85.1 |
+| zhu1090093659/dsh-web | 10687 | 0.1.1 → 0.0.1 |
+| elysia395/dsh-wallpaper-engine | 8437 | 0.7.0 → 1.4.3 |
+| MeteorNOX/DeepSeek-Balance-Whale-Widget | 7502 | 0.2.10 → 0.4.2 |
+| bowenliang123/dsh-context | 5604 | 0.42.0 → 0.88.0 |
 | ranxianglei/billion-context | 5170 | 0.1.131 → 0.1.184 |
-| liustack/modlens | 5057 | 3.25.4 → 3.27.5 |
-| xmanrui/dsh-im | 3764 | 4.11.0 → 5.10.0 |
-| liguobao/ds-harness-remote | 3570 | 0.4.9 → 0.6.7 |
+| liustack/modlens | 5115 | 3.25.4 → 3.27.6 |
+| liguobao/ds-harness-remote | 3996 | 0.4.9 → 0.6.8 |
+| xmanrui/dsh-im | 3866 | 4.11.0 → 5.10.0 |
 
 ## 深检抽样（写面 / 消毒）
 - 抽样 8 个：只读/无写面 1 · 检出写面 7 · 渲染带消毒 5
