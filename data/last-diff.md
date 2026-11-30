@@ -1,25 +1,30 @@
 # 快照 Diff · 2026-11-30
 
-- 当前权威插件：**29057**（上次 29057）
-- 新增 0 · 消失 0
+- 当前权威插件：**30467**（上次 29057）
+- 新增 1410 · 消失 0
 
-## 新增（Top 0）
+## 新增（Top 20）
+- ASER-ho/Loji-skill ★14 
+- Atul-8/ai-coordination ★4 
+- sayzwx/dsh-progress-tree ★2 
+- duduk233/dsh-plugin-miliastra-toolbox ★38 (npm ✓)
+- nonentity303/dsh-drydock ★12 (npm ✓)
+- sakanamaru/dsh-minato-legacy ★1 
+- imShangLi/dsh-desktop-browser ★0 
+- MaoZhiqin/dsh-file-fix ★1 (npm ✓)
+- tzzs/dsh-git-workspace ★0 
+- can-mrjin/dsh-particle-whale ★0 
+- The-Bluebu/dsh-wallpaper ★1 
+- Junfei-Z/dsh-phone-remote ★1 (npm ✓)
+- ShenpingDD/dsh-wooden-fish ★0 (npm ✓)
+- bingyuanshangdexianmiao/dsp-deepseek-peak ★0 
+- jh76111/dsh-session-fork ★9 (npm ✓)
+- cognicores/claraconverts-agents ★0 (npm ✓)
+- TokensAPI/tokens_DshWebSearch_code ★0 
+- MaoZhiqin/dsh-keyring ★0 (npm ✓)
+- CeruleanCode/dsh-notify ★0 (npm ✓)
+- Yang-wudi/dsh-video-gen ★0 (npm ✓)
 
 ## 消失（Top 0）
 
 ## star 涨幅榜
-- Ebony-Vinyl/dsh-our-free-model：84054 → 90667（+6613）
-- kingcharleslzy-ai/dsh-purge：11673 → 13761（+2088）
-- superdesigndev/treg：8749 → 9919（+1170）
-- alchaincyf/huashu-design：30450 → 31237（+787）
-- helloHub1212/dsh-windows-mcp：2200 → 2918（+718）
-- dsh-market/dsh-market：13244 → 13802（+558）
-- elysia395/dsh-wallpaper-engine：7892 → 8437（+545）
-- alchaincyf/nuwa-skill：38820 → 39325（+505）
-- mmparko/dsh-purge：5805 → 6251（+446）
-- liguobao/ds-harness-remote：3570 → 3996（+426）
-- CallMeGuLab/dsh-purge-safe：821 → 1189（+368）
-- shanliuling/dsh-image-gen：1680 → 1915（+235）
-- Sutera-Diffusus/dsh-whale-musume：0 → 228（+228）
-- yushang657/DSH-YS-pojia：9 → 225（+216）
-- WNLUO/dsh-mobile-plugin：242 → 457（+215）
