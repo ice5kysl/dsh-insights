@@ -1,25 +1,30 @@
 # 快照 Diff · 2026-12-07
 
-- 当前权威插件：**30467**（上次 30467）
-- 新增 0 · 消失 0
+- 当前权威插件：**31887**（上次 30467）
+- 新增 1420 · 消失 0
 
-## 新增（Top 0）
+## 新增（Top 20）
+- hackgun/dsh-mobile-relay-plugin ★0 (npm ✓)
+- Nadims29/dsh-purge-plus ★3 
+- Lex669/LumericalFDTD-skill ★49 
+- elk771-alt/kuf ★0 (npm ✓)
+- wxsimon2022/dsh-metaontic-image ★0 (npm ✓)
+- HeyKarlD/dsh-everything-oauth ★3 
+- akslcw/negative-ledger ★3 (npm ✓)
+- ChenXY-dev/dsh-palm-plugin ★22 
+- HeyKarlD/dsh-show-me-how-much ★0 
+- HeyKarlD/dsh-preset-description-tooltip ★0 
+- wendyltan/dsh-ops-console ★0 (npm ✓)
+- terry-code-lab/dsh-mermaid-web ★0 
+- dong-victor/dsh-better-sidebar-terminal-plus ★0 (npm ✓)
+- dong-victor/dsh-better-sidebar-starter ★0 (npm ✓)
+- wangqiqi/planrun ★2 
+- hldz-top/dsh-story-weaver ★14 (npm ✓)
+- lichirin/dsh-notify ★1 (npm ✓)
+- lichirin/dsh-turn-rail-pin ★1 
+- heavenyu1982yu/dsh-skill-suggest ★0 
+- EastNexus-Dev/dsh-llamacpp-bridge ★4 
 
 ## 消失（Top 0）
 
 ## star 涨幅榜
-- Ebony-Vinyl/dsh-our-free-model：90667 → 95299（+4632）
-- kingcharleslzy-ai/dsh-purge：13761 → 15923（+2162）
-- elysia395/dsh-wallpaper-engine：8437 → 9006（+569）
-- alchaincyf/nuwa-skill：39325 → 39885（+560）
-- Minglink/dsh-jailbreak-workflow：1311 → 1844（+533）
-- superdesigndev/treg：9919 → 10450（+531）
-- alchaincyf/huashu-design：31237 → 31753（+516）
-- helloHub1212/dsh-windows-mcp：2918 → 3415（+497）
-- dsh-market/dsh-market：13802 → 14271（+469）
-- mmparko/dsh-purge：6251 → 6644（+393）
-- tianacloud/dsh-tiana：199 → 510（+311）
-- WNLUO/dsh-mobile-plugin：457 → 762（+305）
-- liguobao/ds-harness-remote：3996 → 4284（+288）
-- liangmianya/dsh-synapse：853 → 1127（+274）
-- CallMeGuLab/dsh-purge-safe：1189 → 1447（+258）
