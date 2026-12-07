@@ -1,15 +1,15 @@
 # 致 dsh-agent-db-studio 的作者：一期一会 · 观测分享
 
-> junrui-li/dsh-agent-db-studio · 第 1 期（数据快照 2026-11-30）
+> junrui-li/dsh-agent-db-studio · 第 1 期（数据快照 2026-12-07）
 
 你好！我们是 **DSH Insights · DeepSeek Harness 全景观察站（dsh-insights.com）**——一个对 dsh 插件生态做公开观测的小项目。这封信把我们采集到的关于 dsh-agent-db-studio 的公开数据和一些不成熟的想法分享给你，**仅供参考，不构成任何要求**；说得不对的地方欢迎直接指出（评分规则公开在 [About](https://dsh-insights.com/about/?utm_source=letter&utm_medium=markdown)，可复核可反驳）。
 
-**我们的启发式模型给当前状态的读数：A（91/100）** · 在「模型 / 代理」类 2975 个插件的分布里大致位于前列（同类中位 76）。模型只看公开信号（文档/发布/维护节奏等），读不出插件的真实质量——它更适合用来发现「可能被忽略的细节」，而不是下结论。
+**我们的启发式模型给当前状态的读数：A（91/100）** · 在「模型 / 代理」类 3082 个插件的分布里大致位于前列（同类中位 76）。模型只看公开信号（文档/发布/维护节奏等），读不出插件的真实质量——它更适合用来发现「可能被忽略的细节」，而不是下结论。
 
 - ★0 · 一套 GUI 与 Agent 一体的 DeepSeek Harness 数据库管理插件：agent 用 20 个 db_* 工具查元数据、跑 SQL、按审批改数据；人在 Web 面板里看得见、管得住。  安全内建：写操作只走工单、人工批准后单事务执行，agent 无审批工具；只读连接、缺 WHERE 拦截、写窗口、快照
 - npm：`dsh-agent-db-studio@0.1.0`（2 个版本）
-- 周下载：**113**
-- 最近 push 2026-11-17
+- 周下载：**309**
+- 最近 push 2026-12-01
 
 以下几项检查未发现问题（仅作记录）：files 白名单、npm 已发布、npm 版本同步、README 齐备、中文/双语文档、LICENSE、dsh-plugin topic、已度过新仓观察期、近期活跃。
 
@@ -24,6 +24,6 @@
 
 ---
 
-> 由 DSH Insights · DeepSeek Harness 全景观察站（dsh-insights.com） 自动生成 · 数据快照 2026-11-30
+> 由 DSH Insights · DeepSeek Harness 全景观察站（dsh-insights.com） 自动生成 · 数据快照 2026-12-07
 > 注：本报告为启发式数据初稿，非安全审计；打分 100 起扣四档（fail −20 / 较重 −10 / 中 −5 / 轻 −2），阈值 S≥95 · A≥90 · B≥75 · C≥60。
 

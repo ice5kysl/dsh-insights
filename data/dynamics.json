@@ -1,12 +1,22 @@
 {
-  "fetchedAt": "2026-11-30T23:42:27.438Z",
+  "fetchedAt": "2026-12-07T04:21:52.140Z",
   "dsh": {
     "repo": "deepseek-ai/DeepSeek-Harness",
-    "stars": 289237,
-    "forks": 36195,
-    "pushed_at": "2026-11-28T12:36:09Z",
+    "stars": 291658,
+    "forks": 36621,
+    "pushed_at": "2026-12-05T14:05:59Z",
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "releases": [
+      {
+        "tag": "dsh-v0.2.3-alpha.4",
+        "name": "v0.2.3-alpha.4",
+        "prerelease": true,
+        "published_at": "2026-12-05T14:16:33Z",
+        "breaking": true,
+        "summary": "新增 Environment 插件（实验性），可通过 SSH 让工具（文件读写、搜索、Shell 与程序化调用）在远端主机上遵循沙箱策略运行。 @turtle2099,",
+        "added": 11,
+        "fixed": 43
+      },
       {
         "tag": "dsh-v0.2.3-alpha.3",
         "name": "v0.2.3-alpha.3",
@@ -76,16 +86,6 @@
         "summary": "Git Worktree 支持按分支、提交和文件类型审阅改动，并直接处理 GitHub 评审、同步已审阅进度和更新分支。",
         "added": 3,
         "fixed": 49
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.1",
-        "name": "v0.2.2-rc.1",
-        "prerelease": true,
-        "published_at": "2026-11-04T13:07:14Z",
-        "breaking": true,
-        "summary": "完善手机和平板适配，优化软键盘交互、导航与窄屏布局，保持菜单和操作入口可用。 @Stevring, @turtle2099, @LegGasai, @EricMoin,",
-        "added": 13,
-        "fixed": 38
       }
     ],
     "npm": {
@@ -93,10 +93,14 @@
       "distTags": {
         "next": "0.2.2-rc.5",
         "latest": "0.2.2-rc.5",
-        "alpha": "0.2.3-alpha.3"
+        "alpha": "0.2.3-alpha.4"
       },
-      "modified": "2026-11-28T12:35:25.945Z",
+      "modified": "2026-12-05T14:21:08.990Z",
       "versions": [
+        {
+          "version": "0.2.3-alpha.4",
+          "time": "2026-12-05T14:21:08.798Z"
+        },
         {
           "version": "0.2.3-alpha.3",
           "time": "2026-11-28T12:35:25.749Z"
@@ -132,10 +136,6 @@
         {
           "version": "0.2.2-alpha.3",
           "time": "2026-11-03T07:48:26.202Z"
-        },
-        {
-          "version": "0.2.1-rc.5",
-          "time": "2026-10-29T14:15:23.355Z"
         }
       ]
     }
@@ -143,8 +143,8 @@
   "platform": [
     {
       "repo": "deepseek-ai/DeepSeek-V3",
-      "stars": 104944,
-      "forks": 16743,
+      "stars": 104977,
+      "forks": 16741,
       "pushed_at": "2025-08-28T03:24:37Z",
       "description": "",
       "latestRelease": {
@@ -160,8 +160,8 @@
     },
     {
       "repo": "deepseek-ai/DeepSeek-R1",
-      "stars": 92054,
-      "forks": 11657,
+      "stars": 92066,
+      "forks": 11647,
       "pushed_at": "2025-06-27T08:35:54Z",
       "description": "",
       "latestRelease": {
@@ -177,48 +177,48 @@
     },
     {
       "repo": "deepseek-ai/awesome-deepseek-integration",
-      "stars": 40088,
-      "forks": 4375,
+      "stars": 40139,
+      "forks": 4385,
       "pushed_at": "2026-11-13T10:31:30Z",
       "description": "Integrate the DeepSeek API into popular software",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/DeepInfer",
-      "stars": 26463,
-      "forks": 3272,
-      "pushed_at": "2026-11-19T08:28:29Z",
+      "stars": 27845,
+      "forks": 3443,
+      "pushed_at": "2026-12-02T03:30:57Z",
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/dsh-superagent-prototype",
-      "stars": 24876,
-      "forks": 3145,
+      "stars": 25239,
+      "forks": 3200,
       "pushed_at": "2026-11-03T09:29:14Z",
       "description": "Towards a More Autonomous Agent System",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/DeepSeek-Coder",
-      "stars": 24413,
-      "forks": 2949,
+      "stars": 24418,
+      "forks": 2948,
       "pushed_at": "2025-11-11T06:44:56Z",
       "description": "DeepSeek Coder: Let the Code Write Itself",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/DeepSeek-OCR",
-      "stars": 24200,
-      "forks": 2216,
+      "stars": 24220,
+      "forks": 2219,
       "pushed_at": "2026-01-27T03:45:14Z",
       "description": "Contexts Optical Compression",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/Janus",
-      "stars": 17774,
-      "forks": 2229,
+      "stars": 17772,
+      "forks": 2230,
       "pushed_at": "2025-02-01T07:58:29Z",
       "description": "Janus-Series: Unified Multimodal Understanding and Generation Models",
       "latestRelease": null

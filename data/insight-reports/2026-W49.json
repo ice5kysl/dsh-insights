@@ -1,0 +1,120 @@
+{
+  "week": "2026-W49",
+  "range": "2026/11/30～2026/12/06",
+  "generatedAt": "2026-12-07T04:51:29.683Z",
+  "model": "deepseek-v4-pro",
+  "usage": {
+    "prompt_tokens": 12614,
+    "completion_tokens": 13536,
+    "total_tokens": 26150,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 8240
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 12614
+  },
+  "title": {
+    "zh": "DSH 生态洞察 · 2026-W49",
+    "en": "DSH Ecosystem Insights · 2026-W49"
+  },
+  "signals": [
+    {
+      "kind": "growth-anomaly",
+      "severity": "mid",
+      "fact": "本周新增 14950，近 3 周均值 2357——突增，可能有批量导入/刷库",
+      "factEn": "14950 new this week vs 2357 weekly average — a spike; possible batch import/farming",
+      "data": {
+        "added": 14950,
+        "mean": 2357
+      }
+    },
+    {
+      "kind": "owner-cluster",
+      "severity": "mid",
+      "fact": "账号 uckkk 有 1286 个插件、均分仅 56——疑似批量刷库/模板复制",
+      "factEn": "Account uckkk holds 1286 plugins, avg score only 56 — suspected template farming",
+      "data": {
+        "owner": "uckkk",
+        "count": 1286,
+        "scored": 1286,
+        "avg": 56,
+        "noReadme": 0
+      }
+    },
+    {
+      "kind": "owner-cluster",
+      "severity": "mid",
+      "fact": "账号 xushilianzhuren 有 52 个插件、均分仅 51——疑似批量刷库/模板复制",
+      "factEn": "Account xushilianzhuren holds 52 plugins, avg score only 51 — suspected template farming",
+      "data": {
+        "owner": "xushilianzhuren",
+        "count": 52,
+        "scored": 52,
+        "avg": 51,
+        "noReadme": 0
+      }
+    },
+    {
+      "kind": "owner-cluster",
+      "severity": "mid",
+      "fact": "账号 lengrufeng2008 有 26 个插件、均分仅 59——疑似批量刷库/模板复制",
+      "factEn": "Account lengrufeng2008 holds 26 plugins, avg score only 59 — suspected template farming",
+      "data": {
+        "owner": "lengrufeng2008",
+        "count": 26,
+        "scored": 26,
+        "avg": 59,
+        "noReadme": 0
+      }
+    },
+    {
+      "kind": "owner-cluster",
+      "severity": "mid",
+      "fact": "账号 43aquarius 有 17 个插件、均分仅 56、1 个无 README——疑似批量刷库/模板复制",
+      "factEn": "Account 43aquarius holds 17 plugins, avg score only 56, 1 without README — suspected template farming",
+      "data": {
+        "owner": "43aquarius",
+        "count": 17,
+        "scored": 17,
+        "avg": 56,
+        "noReadme": 1
+      }
+    },
+    {
+      "kind": "owner-cluster",
+      "severity": "mid",
+      "fact": "账号 baldovinmarques391-design 有 15 个插件、均分仅 56——疑似批量刷库/模板复制",
+      "factEn": "Account baldovinmarques391-design holds 15 plugins, avg score only 56 — suspected template farming",
+      "data": {
+        "owner": "baldovinmarques391-design",
+        "count": 15,
+        "scored": 15,
+        "avg": 56,
+        "noReadme": 0
+      }
+    },
+    {
+      "kind": "npm-stale",
+      "severity": "low",
+      "fact": "10 个插件仓库版本领先 npm 发布版本——安装侧拿到的是旧版",
+      "factEn": "10 plugins have repo versions ahead of npm — installs get outdated builds",
+      "data": {
+        "count": 10
+      }
+    },
+    {
+      "kind": "breaking-release",
+      "severity": "high",
+      "fact": "dsh 官方本周发布 1 个版本，其中 1 个含 breaking 变更（dsh-v0.2.3-alpha.4）——插件作者需评估适配",
+      "factEn": "dsh shipped 1 releases this week, 1 with breaking changes (dsh-v0.2.3-alpha.4) — plugin authors must adapt",
+      "data": {
+        "releases": [
+          "dsh-v0.2.3-alpha.4"
+        ]
+      }
+    }
+  ]
+}
