@@ -1,12 +1,22 @@
 {
-  "fetchedAt": "2026-12-14T08:29:24.468Z",
+  "fetchedAt": "2026-12-14T09:17:11.478Z",
   "dsh": {
     "repo": "deepseek-ai/DeepSeek-Harness",
-    "stars": 294685,
-    "forks": 37064,
-    "pushed_at": "2026-12-12T11:33:26Z",
+    "stars": 294714,
+    "forks": 37070,
+    "pushed_at": "2026-12-14T08:37:38Z",
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "releases": [
+      {
+        "tag": "dsh-v0.3.0-rc.2",
+        "name": "v0.3.0-rc.2",
+        "prerelease": true,
+        "published_at": "2026-12-14T08:36:36Z",
+        "breaking": true,
+        "summary": "自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223,",
+        "added": 2,
+        "fixed": 5
+      },
       {
         "tag": "dsh-v0.3.0-rc.1",
         "name": "v0.3.0-rc.1",
@@ -76,27 +86,21 @@
         "summary": "DeepSeek 模型使用 DeepSeek 服务端搜索，搜索不按次收费；其他模型默认使用 DeepSeek Search API。",
         "added": 0,
         "fixed": 0
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.4",
-        "name": "v0.2.2-rc.4",
-        "prerelease": true,
-        "published_at": "2026-11-17T17:53:41Z",
-        "breaking": false,
-        "summary": "优化模型请求收到异常消息响应时的表现。",
-        "added": 0,
-        "fixed": 4
       }
     ],
     "npm": {
       "pkg": "@deepseek-ai/dsh",
       "distTags": {
-        "latest": "0.3.0-rc.1",
         "alpha": "0.3.0-alpha.1",
-        "next": "0.3.0-rc.1"
+        "next": "0.3.0-rc.2",
+        "latest": "0.3.0-rc.1"
       },
-      "modified": "2026-12-14T03:31:59.786Z",
+      "modified": "2026-12-14T08:54:51.412Z",
       "versions": [
+        {
+          "version": "0.3.0-rc.2",
+          "time": "2026-12-14T08:54:51.188Z"
+        },
         {
           "version": "0.3.0-rc.1",
           "time": "2026-12-12T11:59:11.336Z"
@@ -132,10 +136,6 @@
         {
           "version": "0.2.2-rc.3",
           "time": "2026-11-13T08:05:45.455Z"
-        },
-        {
-          "version": "0.2.2-rc.2",
-          "time": "2026-11-12T02:16:12.076Z"
         }
       ]
     }
@@ -143,7 +143,7 @@
   "platform": [
     {
       "repo": "deepseek-ai/DeepSeek-V3",
-      "stars": 105031,
+      "stars": 105032,
       "forks": 16739,
       "pushed_at": "2025-08-28T03:24:37Z",
       "description": "",
@@ -160,7 +160,7 @@
     },
     {
       "repo": "deepseek-ai/DeepSeek-R1",
-      "stars": 92088,
+      "stars": 92089,
       "forks": 11652,
       "pushed_at": "2025-06-27T08:35:54Z",
       "description": "",
@@ -177,24 +177,24 @@
     },
     {
       "repo": "deepseek-ai/awesome-deepseek-integration",
-      "stars": 40189,
-      "forks": 4400,
+      "stars": 40188,
+      "forks": 4401,
       "pushed_at": "2026-11-13T10:31:30Z",
       "description": "Integrate the DeepSeek API into popular software",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/DeepInfer",
-      "stars": 28035,
-      "forks": 3496,
+      "stars": 28034,
+      "forks": 3497,
       "pushed_at": "2026-12-12T18:50:26Z",
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/dsh-superagent-prototype",
-      "stars": 25478,
-      "forks": 3240,
+      "stars": 25479,
+      "forks": 3241,
       "pushed_at": "2026-11-03T09:29:14Z",
       "description": "Towards a More Autonomous Agent System",
       "latestRelease": null
