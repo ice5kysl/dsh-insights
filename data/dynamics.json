@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-14T04:42:52.336Z",
+  "fetchedAt": "2026-12-14T05:58:58.515Z",
   "dsh": {
     "repo": "deepseek-ai/DeepSeek-Harness",
-    "stars": 294592,
-    "forks": 37048,
+    "stars": 294617,
+    "forks": 37052,
     "pushed_at": "2026-12-12T11:33:26Z",
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "releases": [
@@ -160,7 +160,7 @@
     },
     {
       "repo": "deepseek-ai/DeepSeek-R1",
-      "stars": 92086,
+      "stars": 92085,
       "forks": 11651,
       "pushed_at": "2025-06-27T08:35:54Z",
       "description": "",
@@ -177,7 +177,7 @@
     },
     {
       "repo": "deepseek-ai/awesome-deepseek-integration",
-      "stars": 40187,
+      "stars": 40188,
       "forks": 4399,
       "pushed_at": "2026-11-13T10:31:30Z",
       "description": "Integrate the DeepSeek API into popular software",
@@ -185,16 +185,16 @@
     },
     {
       "repo": "deepseek-ai/DeepInfer",
-      "stars": 28030,
-      "forks": 3496,
+      "stars": 28031,
+      "forks": 3497,
       "pushed_at": "2026-12-12T18:50:26Z",
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "latestRelease": null
     },
     {
       "repo": "deepseek-ai/dsh-superagent-prototype",
-      "stars": 25471,
-      "forks": 3239,
+      "stars": 25475,
+      "forks": 3240,
       "pushed_at": "2026-11-03T09:29:14Z",
       "description": "Towards a More Autonomous Agent System",
       "latestRelease": null
@@ -289,13 +289,13 @@
   ],
   "compatSignal": {
     "distTags": {
-      "next": "0.2.2-rc.5",
-      "latest": "0.2.2-rc.5",
-      "alpha": "0.2.3-alpha.4"
+      "latest": "0.3.0-rc.1",
+      "alpha": "0.3.0-alpha.1",
+      "next": "0.3.0-rc.1"
     },
-    "pluginsProbed": 11089,
-    "declaringEngines": 3479,
-    "declaringPeers": 5800
+    "pluginsProbed": 11680,
+    "declaringEngines": 3980,
+    "declaringPeers": 5946
   },
   "note": "只含可观测公开信号（releases / dist-tags / repo 活动 / API 模型清单），不含新闻舆情；DeepSeek 模型发布可能先在官网/HuggingFace（GitHub 仓库动态自动纳入，API 模型经 /models 端点探测）。rc 兼容雷达 v0 依赖契约字段声明率，见 /about。"
 }
