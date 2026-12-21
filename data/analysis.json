@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T09:28:00.454Z",
+  "generatedAt": "2026-12-21T09:35:06.250Z",
   "totals": {
     "authoritative": 36136,
-    "active7": 5850,
+    "active7": 5843,
     "active7Pct": 16.2,
-    "active30": 12996,
+    "active30": 12993,
     "active30Pct": 36,
     "ageGate1": 35546,
     "ageGate1Pct": 98.4,
@@ -137,7 +137,7 @@
         "2026-09-28": 543,
         "2025-12-22": 1,
         "2026-10-05": 504,
-        "2026-10-12": 709,
+        "2026-10-12": 710,
         "2024-08-12": 1,
         "2026-05-11": 2,
         "2026-10-19": 1068,
@@ -193,7 +193,7 @@
         "2026-09-21": 19,
         "2026-09-28": 33,
         "2026-10-05": 35,
-        "2026-10-12": 58,
+        "2026-10-12": 57,
         "2026-10-19": 122,
         "2026-10-26": 90,
         "2026-11-02": 146,
@@ -252,7 +252,7 @@
         "2022-03-07": 1,
         "2025-11-17": 1,
         "2026-12-07": 425,
-        "2026-12-14": 345
+        "2026-12-14": 344
       },
       "D": {
         "2026-08-10": 373,
@@ -281,7 +281,7 @@
         "2026-11-23": 78,
         "2026-11-30": 76,
         "2026-12-07": 44,
-        "2026-12-14": 2
+        "2026-12-14": 3
       }
     }
   },
@@ -611,7 +611,7 @@
     "covered": 1208,
     "coveredPct": 3.3,
     "none": 34928,
-    "fetchedAt": "2026-12-21T09:26:45.472Z"
+    "fetchedAt": "2026-12-21T09:33:45.158Z"
   },
   "suggested": [
     {
@@ -649,42 +649,6 @@
       "covered": false,
       "weekly": 1415,
       "pkgName": "dsh-plugin-notify-sounds"
-    },
-    {
-      "full_name": "zhz8888/dsh-ios-simulator-helper",
-      "stars": 3,
-      "score": 94,
-      "grade": "A",
-      "dimScores": {
-        "eng": 96,
-        "docs": 98,
-        "discover": 100,
-        "maint": 100
-      },
-      "drops": [
-        {
-          "code": "manifest.not-lib-main",
-          "sev": "minor",
-          "label": "main 不是 lib/index.js（产物布局非常规）"
-        },
-        {
-          "code": "eng.no-ci",
-          "sev": "minor",
-          "label": "无 CI workflow（.github/workflows）"
-        },
-        {
-          "code": "docs.no-docs-dir",
-          "sev": "minor",
-          "label": "无 docs/ 目录（文档深度不足）"
-        }
-      ],
-      "missing": [],
-      "category": "工具 / 效率",
-      "inAwesome": false,
-      "inImsai": false,
-      "covered": false,
-      "weekly": 368,
-      "pkgName": "@zhz8888/dsh-ios-simulator-helper"
     },
     {
       "full_name": "REALOIYO/dsh-qwenwork-connector",
@@ -1290,6 +1254,37 @@
       "covered": false,
       "weekly": 293,
       "pkgName": "dsh-theme-plugin"
+    },
+    {
+      "full_name": "hytime/dsh-thinking-effort",
+      "stars": 64,
+      "score": 93,
+      "grade": "A",
+      "dimScores": {
+        "eng": 93,
+        "docs": 100,
+        "discover": 100,
+        "maint": 100
+      },
+      "drops": [
+        {
+          "code": "manifest.not-lib-main",
+          "sev": "minor",
+          "label": "main 不是 lib/index.js（产物布局非常规）"
+        },
+        {
+          "code": "npm.version-drift",
+          "sev": "warn",
+          "label": "npm latest 与仓库版本不一致（含抢注/错配可能）"
+        }
+      ],
+      "missing": [],
+      "category": "模型 / 代理",
+      "inAwesome": false,
+      "inImsai": false,
+      "covered": false,
+      "weekly": 1345,
+      "pkgName": "@hytime/dsh-thinking-effort"
     }
   ],
   "downloads": {
@@ -1908,10 +1903,10 @@
   },
   "quality": {
     "grades": {
-      "A": 1326,
-      "B": 15492,
-      "C": 14802,
-      "D": 4263,
+      "A": 1325,
+      "B": 15493,
+      "C": 14801,
+      "D": 4264,
       "S": 253
     },
     "avgScore": 73.4,
@@ -13484,7 +13479,7 @@
       "lastPush": "2026-12-17",
       "firstCreated": "2026-10-20",
       "delta": 0,
-      "avg": 85.3,
+      "avg": 83.7,
       "topPlugin": "howtomakeaname/dsh-cua-turbo",
       "topStars": 169,
       "topCat": "会话管理"
@@ -16215,8 +16210,8 @@
       "plugins": 3,
       "stars": 8,
       "grades": {
-        "A": 1,
-        "B": 2,
+        "A": 0,
+        "B": 3,
         "C": 0,
         "D": 0
       },
@@ -16226,7 +16221,7 @@
       "lastPush": "2026-12-15",
       "firstCreated": "2026-10-05",
       "delta": 0,
-      "avg": 88,
+      "avg": 86.3,
       "topPlugin": "zhz8888/dsh-radeon-cloud-patcher",
       "topStars": 3,
       "topCat": "工具 / 效率"
@@ -244168,7 +244163,7 @@
       "lastPush": "2026-09-23",
       "firstCreated": "2026-08-17",
       "delta": 0,
-      "avg": 71,
+      "avg": 68.5,
       "topPlugin": "zerorigin-studio/dsh-deepseek-chat",
       "topStars": 8,
       "topCat": "其它"
@@ -245734,8 +245729,8 @@
       "grades": {
         "A": 0,
         "B": 0,
-        "C": 1,
-        "D": 0
+        "C": 0,
+        "D": 1
       },
       "ab": 0,
       "npm": 0,
@@ -245743,7 +245738,7 @@
       "lastPush": "2026-12-14",
       "firstCreated": "2026-12-14",
       "delta": 0,
-      "avg": 69,
+      "avg": 59,
       "topPlugin": "MWDLH/kaleidosec-dsh",
       "topStars": 9,
       "topCat": "工具 / 效率"
@@ -435898,7 +435893,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-19",
       "delta": 0,
-      "avg": 67,
+      "avg": 62,
       "topPlugin": "Yyyl99/dsh-selection-translate",
       "topStars": 0,
       "topCat": "其它"
@@ -458132,7 +458127,7 @@
       "count": 41168,
       "at": "2026-12-21T01:08:31.339Z"
     },
-    "candidates": 42425,
+    "candidates": 42426,
     "candidatesByWeek": {
       "2020-03-23": 2,
       "2017-12-11": 1,
@@ -458249,7 +458244,7 @@
       "2026-11-30": 1600,
       "2026-12-07": 1335,
       "2026-12-14": 2125,
-      "2026-12-21": 133,
+      "2026-12-21": 134,
       "2025-08-04": 1,
       "2022-07-18": 1,
       "2025-10-20": 2,
