@@ -1,15 +1,15 @@
 # 致 dsh-feishu-mcp 的作者：一期一会 · 观测分享
 
-> TryToFindHeart/dsh-feishu-mcp · 第 1 期（数据快照 2026-12-14）
+> TryToFindHeart/dsh-feishu-mcp · 第 1 期（数据快照 2026-12-21）
 
 你好！我们是 **DSH Insights · DeepSeek Harness 全景观察站（dsh-insights.com）**——一个对 dsh 插件生态做公开观测的小项目。这封信把我们采集到的关于 dsh-feishu-mcp 的公开数据和一些不成熟的想法分享给你，**仅供参考，不构成任何要求**；说得不对的地方欢迎直接指出（评分规则公开在 [About](https://dsh-insights.com/about/?utm_source=letter&utm_medium=markdown)，可复核可反驳）。
 
-**我们的启发式模型给当前状态的读数：B（86/100）** · 在「消息 / 协作集成」类 983 个插件的分布里大致位于前列（同类中位 76）。模型只看公开信号（文档/发布/维护节奏等），读不出插件的真实质量——它更适合用来发现「可能被忽略的细节」，而不是下结论。
+**我们的启发式模型给当前状态的读数：B（86/100）** · 在「消息 / 协作集成」类 1037 个插件的分布里大致位于前列（同类中位 75）。模型只看公开信号（文档/发布/维护节奏等），读不出插件的真实质量——它更适合用来发现「可能被忽略的细节」，而不是下结论。
 
 - ★3 · DeepSeek Harness 飞书插件：私聊指挥 DSH（文本/图片/文件/文件夹），每轮结果卡片强提醒；扫码建应用、长连接无需公网回调。模型小字与 /model 切换、/id 会话状态、审批/提问卡、Typing、会话按钮切换，群 Webhook 与应用机器人双通道。
 - npm：`dsh-feishu-mcp@0.1.3`（4 个版本）
-- 周下载：**103**
-- 最近 push 2026-12-08
+- 周下载：**135**
+- 最近 push 2026-12-18
 
 以下几项检查未发现问题（仅作记录）：client 导出齐备、files 白名单、npm 已发布、README 齐备、中文/双语文档、dsh-plugin topic、已度过新仓观察期、近期活跃。
 
@@ -25,6 +25,6 @@
 
 ---
 
-> 由 DSH Insights · DeepSeek Harness 全景观察站（dsh-insights.com） 自动生成 · 数据快照 2026-12-14
+> 由 DSH Insights · DeepSeek Harness 全景观察站（dsh-insights.com） 自动生成 · 数据快照 2026-12-21
 > 注：本报告为启发式数据初稿，非安全审计；打分 100 起扣四档（fail −20 / 较重 −10 / 中 −5 / 轻 −2），阈值 S≥95 · A≥90 · B≥75 · C≥60。
 
