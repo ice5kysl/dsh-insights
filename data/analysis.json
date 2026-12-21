@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T09:18:14.069Z",
+  "generatedAt": "2026-12-21T09:28:00.454Z",
   "totals": {
     "authoritative": 36136,
-    "active7": 5857,
+    "active7": 5850,
     "active7Pct": 16.2,
-    "active30": 12999,
+    "active30": 12996,
     "active30Pct": 36,
     "ageGate1": 35546,
     "ageGate1Pct": 98.4,
@@ -137,7 +137,7 @@
         "2026-09-28": 543,
         "2025-12-22": 1,
         "2026-10-05": 504,
-        "2026-10-12": 708,
+        "2026-10-12": 709,
         "2024-08-12": 1,
         "2026-05-11": 2,
         "2026-10-19": 1068,
@@ -193,7 +193,7 @@
         "2026-09-21": 19,
         "2026-09-28": 33,
         "2026-10-05": 35,
-        "2026-10-12": 59,
+        "2026-10-12": 58,
         "2026-10-19": 122,
         "2026-10-26": 90,
         "2026-11-02": 146,
@@ -611,7 +611,7 @@
     "covered": 1208,
     "coveredPct": 3.3,
     "none": 34928,
-    "fetchedAt": "2026-12-21T09:16:54.173Z"
+    "fetchedAt": "2026-12-21T09:26:45.472Z"
   },
   "suggested": [
     {
@@ -649,42 +649,6 @@
       "covered": false,
       "weekly": 1415,
       "pkgName": "dsh-plugin-notify-sounds"
-    },
-    {
-      "full_name": "zhz8888/dsh-android-emulator-helper",
-      "stars": 2,
-      "score": 94,
-      "grade": "A",
-      "dimScores": {
-        "eng": 96,
-        "docs": 98,
-        "discover": 100,
-        "maint": 100
-      },
-      "drops": [
-        {
-          "code": "manifest.not-lib-main",
-          "sev": "minor",
-          "label": "main 不是 lib/index.js（产物布局非常规）"
-        },
-        {
-          "code": "eng.no-ci",
-          "sev": "minor",
-          "label": "无 CI workflow（.github/workflows）"
-        },
-        {
-          "code": "docs.no-docs-dir",
-          "sev": "minor",
-          "label": "无 docs/ 目录（文档深度不足）"
-        }
-      ],
-      "missing": [],
-      "category": "工具 / 效率",
-      "inAwesome": false,
-      "inImsai": false,
-      "covered": false,
-      "weekly": 575,
-      "pkgName": "@zhz8888/dsh-android-emulator-helper"
     },
     {
       "full_name": "zhz8888/dsh-ios-simulator-helper",
@@ -1295,6 +1259,37 @@
       "covered": false,
       "weekly": 5612,
       "pkgName": "stratagate-dsh"
+    },
+    {
+      "full_name": "nevertoday/dsh-theme-plugin",
+      "stars": 29,
+      "score": 93,
+      "grade": "A",
+      "dimScores": {
+        "eng": 98,
+        "docs": 100,
+        "discover": 100,
+        "maint": 95
+      },
+      "drops": [
+        {
+          "code": "npm.release-stale",
+          "sev": "warn",
+          "label": "npm 发布停滞超 90 天"
+        },
+        {
+          "code": "eng.no-ci",
+          "sev": "minor",
+          "label": "无 CI workflow（.github/workflows）"
+        }
+      ],
+      "missing": [],
+      "category": "主题 / 视觉美化",
+      "inAwesome": false,
+      "inImsai": false,
+      "covered": false,
+      "weekly": 293,
+      "pkgName": "dsh-theme-plugin"
     }
   ],
   "downloads": {
@@ -1913,8 +1908,8 @@
   },
   "quality": {
     "grades": {
-      "A": 1327,
-      "B": 15491,
+      "A": 1326,
+      "B": 15492,
       "C": 14802,
       "D": 4263,
       "S": 253
@@ -16220,8 +16215,8 @@
       "plugins": 3,
       "stars": 8,
       "grades": {
-        "A": 2,
-        "B": 1,
+        "A": 1,
+        "B": 2,
         "C": 0,
         "D": 0
       },
@@ -16231,7 +16226,7 @@
       "lastPush": "2026-12-15",
       "firstCreated": "2026-10-05",
       "delta": 0,
-      "avg": 89.7,
+      "avg": 88,
       "topPlugin": "zhz8888/dsh-radeon-cloud-patcher",
       "topStars": 3,
       "topCat": "工具 / 效率"
@@ -211753,7 +211748,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-21",
       "delta": 0,
-      "avg": 86,
+      "avg": 81,
       "topPlugin": "forkgo430/dsh-clash",
       "topStars": 0,
       "topCat": "开发 / 数据"
@@ -436974,7 +436969,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-21",
       "delta": 0,
-      "avg": 57,
+      "avg": 52,
       "topPlugin": "Geqiandipan/dsh-oh-my-pi",
       "topStars": 0,
       "topCat": "侧栏 / 工作区"
@@ -458137,7 +458132,7 @@
       "count": 41168,
       "at": "2026-12-21T01:08:31.339Z"
     },
-    "candidates": 42422,
+    "candidates": 42425,
     "candidatesByWeek": {
       "2020-03-23": 2,
       "2017-12-11": 1,
@@ -458254,7 +458249,7 @@
       "2026-11-30": 1600,
       "2026-12-07": 1335,
       "2026-12-14": 2125,
-      "2026-12-21": 130,
+      "2026-12-21": 133,
       "2025-08-04": 1,
       "2022-07-18": 1,
       "2025-10-20": 2,

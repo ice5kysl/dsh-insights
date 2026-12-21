@@ -4,7 +4,7 @@
 
 ## 总览
 - 权威集规模：**36136**
-- 近 7 天活跃：5857（16.2%）· 近 30 天：12999（36%）
+- 近 7 天活跃：5850（16.2%）· 近 30 天：12996（36%）
 - 仓库年龄 ≥ 1 天（可过收录门禁）：35546（98.4%）
 
 ## 发布与文档
@@ -17,7 +17,6 @@
 
 ## 优质未收录 · 建议收录（Top 15）
 - BillCx330/dsh-plugin-notify-sounds A · 周下载 1415
-- zhz8888/dsh-android-emulator-helper A · 周下载 575
 - zhz8888/dsh-ios-simulator-helper A · 周下载 368
 - REALOIYO/dsh-qwenwork-connector A · 周下载 283
 - railgun20001/dsh-session-row-actions A · 周下载 332
@@ -31,6 +30,7 @@
 - saya-ch/dsh-mobile A · 周下载 10985
 - Nwflower/dsh-chat-import A · 周下载 5807
 - PKUfudawei/dsh-capability-menu A · 周下载 1094
+- xiajiajun516/dsh-config-manager A · 周下载 7944
 
 ## npm 周下载 Top 10
 - sunyuhuirong/deepseek-account：725144
@@ -46,7 +46,7 @@
 
 ## 质量评分（启发式）
 - 平均分 73.4 · S+A 占比 4.4%（值得优先看；A+B 46.5%）
-- S 253 · A 1327 · B 15491 · C 14802 · D 4263
+- S 253 · A 1326 · B 15492 · C 14802 · D 4263
 
 ## 功能分类（启发式 Top 12）
 - 其它：11830
