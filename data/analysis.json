@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T05:28:38.827Z",
+  "generatedAt": "2026-12-21T06:16:45.002Z",
   "totals": {
     "authoritative": 36136,
-    "active7": 6042,
-    "active7Pct": 16.7,
-    "active30": 13075,
-    "active30Pct": 36.2,
+    "active7": 6013,
+    "active7Pct": 16.6,
+    "active30": 13062,
+    "active30Pct": 36.1,
     "ageGate1": 35546,
     "ageGate1Pct": 98.4,
     "byMonth": {
@@ -107,7 +107,7 @@
     },
     "byWeekGrades": {
       "B": {
-        "2026-08-10": 1546,
+        "2026-08-10": 1545,
         "2026-02-16": 3,
         "2026-07-13": 8,
         "2026-04-27": 3,
@@ -148,7 +148,7 @@
         "2026-11-09": 1216,
         "2025-02-10": 1,
         "2026-01-19": 1,
-        "2026-11-16": 1104,
+        "2026-11-16": 1106,
         "2024-06-24": 1,
         "2025-09-22": 1,
         "2026-11-23": 1008,
@@ -157,7 +157,7 @@
         "2026-11-30": 773,
         "2026-12-07": 624,
         "2022-07-25": 1,
-        "2026-12-14": 595
+        "2026-12-14": 594
       },
       "S": {
         "2026-08-03": 1,
@@ -197,8 +197,8 @@
         "2026-10-19": 122,
         "2026-10-26": 90,
         "2026-11-02": 146,
-        "2026-11-09": 101,
-        "2026-11-16": 145,
+        "2026-11-09": 100,
+        "2026-11-16": 143,
         "2026-11-23": 126,
         "2026-11-30": 95,
         "2026-12-07": 99,
@@ -206,7 +206,7 @@
       },
       "C": {
         "2026-01-19": 1,
-        "2026-08-10": 2042,
+        "2026-08-10": 2043,
         "2026-03-09": 2,
         "2026-01-05": 1,
         "2026-08-17": 1492,
@@ -230,7 +230,7 @@
         "2026-06-29": 5,
         "2026-07-27": 2,
         "2026-04-27": 1,
-        "2026-09-07": 443,
+        "2026-09-07": 442,
         "2026-07-06": 2,
         "2026-09-14": 396,
         "2026-09-21": 415,
@@ -242,8 +242,8 @@
         "2026-10-26": 995,
         "2026-11-02": 1225,
         "2023-05-08": 1,
-        "2026-11-09": 1065,
-        "2026-11-16": 698,
+        "2026-11-09": 1066,
+        "2026-11-16": 697,
         "2025-12-01": 1,
         "2026-04-20": 1,
         "2026-11-23": 598,
@@ -252,7 +252,7 @@
         "2022-03-07": 1,
         "2025-11-17": 1,
         "2026-12-07": 425,
-        "2026-12-14": 341
+        "2026-12-14": 342
       },
       "D": {
         "2026-08-10": 373,
@@ -263,7 +263,7 @@
         "2026-05-25": 4,
         "2026-07-27": 1,
         "2026-07-13": 1,
-        "2026-09-07": 74,
+        "2026-09-07": 75,
         "2026-09-14": 61,
         "2026-09-21": 71,
         "2026-09-28": 107,
@@ -277,7 +277,7 @@
         "2026-10-26": 283,
         "2026-11-02": 339,
         "2026-11-09": 372,
-        "2026-11-16": 190,
+        "2026-11-16": 191,
         "2026-11-23": 78,
         "2026-11-30": 76,
         "2026-12-07": 44,
@@ -611,7 +611,7 @@
     "covered": 1208,
     "coveredPct": 3.3,
     "none": 34928,
-    "fetchedAt": "2026-12-21T05:27:18.930Z"
+    "fetchedAt": "2026-12-21T06:15:27.983Z"
   },
   "suggested": [
     {
@@ -1303,19 +1303,24 @@
       {
         "full_name": "sunyuhuirong/deepseek-account",
         "stars": 1,
-        "score": 76,
-        "grade": "B",
+        "score": 71,
+        "grade": "C",
         "dimScores": {
           "eng": 93,
           "docs": 88,
           "discover": 100,
-          "maint": 95
+          "maint": 90
         },
         "drops": [
           {
             "code": "npm.version-drift",
             "sev": "warn",
             "label": "npm latest 与仓库版本不一致（含抢注/错配可能）"
+          },
+          {
+            "code": "npm.release-stale",
+            "sev": "warn",
+            "label": "npm 发布停滞超 90 天"
           },
           {
             "code": "docs.zh-missing",
@@ -1908,10 +1913,10 @@
   },
   "quality": {
     "grades": {
-      "A": 1331,
+      "A": 1328,
       "B": 15516,
-      "C": 14778,
-      "D": 4258,
+      "C": 14779,
+      "D": 4260,
       "S": 253
     },
     "avgScore": 73.4,
@@ -20268,7 +20273,7 @@
       "lastPush": "2026-12-19",
       "firstCreated": "2026-11-06",
       "delta": 0,
-      "avg": 78.3,
+      "avg": 77,
       "topPlugin": "laoyingfuhuole/dsh-browser-use-automation",
       "topStars": 1,
       "topCat": "文件浏览 / 预览"
@@ -20952,8 +20957,8 @@
       "plugins": 3,
       "stars": 1,
       "grades": {
-        "A": 1,
-        "B": 2,
+        "A": 0,
+        "B": 3,
         "C": 0,
         "D": 0
       },
@@ -20963,7 +20968,7 @@
       "lastPush": "2026-12-09",
       "firstCreated": "2026-11-14",
       "delta": 0,
-      "avg": 88.7,
+      "avg": 87,
       "topPlugin": "joythatway/dsh-screenshot",
       "topStars": 1,
       "topCat": "其它"
@@ -31095,7 +31100,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-08-16",
       "delta": 0,
-      "avg": 83,
+      "avg": 80.5,
       "topPlugin": "sfyyy/dsh-vision-bridge",
       "topStars": 6,
       "topCat": "会话管理"
@@ -53763,7 +53768,7 @@
       "lastPush": "2026-12-14",
       "firstCreated": "2026-11-19",
       "delta": 0,
-      "avg": 81,
+      "avg": 78.5,
       "topPlugin": "Echo-Li130/dsh-mcp-toggles",
       "topStars": 0,
       "topCat": "文件浏览 / 预览"
@@ -70223,7 +70228,7 @@
       "lastPush": "2026-12-03",
       "firstCreated": "2026-11-19",
       "delta": 0,
-      "avg": 77.5,
+      "avg": 75,
       "topPlugin": "hentai-joshu/dsh-narration-policy",
       "topStars": 11,
       "topCat": "模型 / 代理"
@@ -81430,27 +81435,6 @@
       "topPlugin": "wellorbetter/dsh-product-delivery-workflow",
       "topStars": 3,
       "topCat": "会话管理"
-    },
-    {
-      "owner": "sunyuhuirong",
-      "plugins": 3,
-      "stars": 5,
-      "grades": {
-        "A": 0,
-        "B": 1,
-        "C": 2,
-        "D": 0
-      },
-      "ab": 1,
-      "npm": 1,
-      "covered": 0,
-      "lastPush": "2026-09-03",
-      "firstCreated": "2026-08-14",
-      "delta": 0,
-      "avg": 71.3,
-      "topPlugin": "sunyuhuirong/shl-session-history",
-      "topStars": 4,
-      "topCat": "其它"
     },
     {
       "owner": "QinLuza",
@@ -99281,8 +99265,8 @@
       "plugins": 1,
       "stars": 3,
       "grades": {
-        "A": 1,
-        "B": 0,
+        "A": 0,
+        "B": 1,
         "C": 0,
         "D": 0
       },
@@ -99292,7 +99276,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-18",
       "delta": 0,
-      "avg": 93,
+      "avg": 88,
       "topPlugin": "JieZhiF/dsh-dumate-provider",
       "topStars": 3,
       "topCat": "模型 / 代理"
@@ -169614,27 +169598,6 @@
       "topCat": "状态 / 监控 / 用量"
     },
     {
-      "owner": "lazofvwupb-crypto",
-      "plugins": 2,
-      "stars": 0,
-      "grades": {
-        "A": 0,
-        "B": 1,
-        "C": 1,
-        "D": 0
-      },
-      "ab": 1,
-      "npm": 0,
-      "covered": 0,
-      "lastPush": "2026-12-14",
-      "firstCreated": "2026-12-14",
-      "delta": 0,
-      "avg": 73.5,
-      "topPlugin": "lazofvwupb-crypto/dsh-openrouter-quota",
-      "topStars": 0,
-      "topCat": "侧栏 / 工作区"
-    },
-    {
       "owner": "qixiaev123",
       "plugins": 2,
       "stars": 0,
@@ -206292,27 +206255,6 @@
       "topCat": "文件浏览 / 预览"
     },
     {
-      "owner": "fengpei666",
-      "plugins": 1,
-      "stars": 0,
-      "grades": {
-        "A": 0,
-        "B": 1,
-        "C": 0,
-        "D": 0
-      },
-      "ab": 1,
-      "npm": 0,
-      "covered": 0,
-      "lastPush": "2026-11-21",
-      "firstCreated": "2026-11-14",
-      "delta": 0,
-      "avg": 76,
-      "topPlugin": "fengpei666/dsh-card-panel",
-      "topStars": 0,
-      "topCat": "其它"
-    },
-    {
       "owner": "lianglllll",
       "plugins": 1,
       "stars": 0,
@@ -212472,8 +212414,8 @@
       "plugins": 1,
       "stars": 0,
       "grades": {
-        "A": 1,
-        "B": 0,
+        "A": 0,
+        "B": 1,
         "C": 0,
         "D": 0
       },
@@ -212483,7 +212425,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-20",
       "delta": 0,
-      "avg": 90,
+      "avg": 85,
       "topPlugin": "nypyp/dsh-device-auth",
       "topStars": 0,
       "topCat": "状态 / 监控 / 用量"
@@ -238498,7 +238440,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-11",
       "delta": 0,
-      "avg": 74,
+      "avg": 69,
       "topPlugin": "WforEvery/dsh-runtime-log",
       "topStars": 101,
       "topCat": "文件浏览 / 预览"
@@ -242320,7 +242262,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-10-23",
       "delta": 0,
-      "avg": 68.2,
+      "avg": 67.2,
       "topPlugin": "yanli-nyan/maid-workspace-activity",
       "topStars": 4,
       "topCat": "侧栏 / 工作区"
@@ -251144,6 +251086,27 @@
       "topPlugin": "xuboboo/dsh-grok-geo",
       "topStars": 3,
       "topCat": "搜索 / 命令面板"
+    },
+    {
+      "owner": "sunyuhuirong",
+      "plugins": 3,
+      "stars": 5,
+      "grades": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "D": 0
+      },
+      "ab": 0,
+      "npm": 1,
+      "covered": 0,
+      "lastPush": "2026-09-03",
+      "firstCreated": "2026-08-14",
+      "delta": 0,
+      "avg": 69.7,
+      "topPlugin": "sunyuhuirong/shl-session-history",
+      "topStars": 4,
+      "topCat": "其它"
     },
     {
       "owner": "clarkzhao",
@@ -351001,6 +350964,27 @@
       "topCat": "工具 / 效率"
     },
     {
+      "owner": "lazofvwupb-crypto",
+      "plugins": 2,
+      "stars": 0,
+      "grades": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "D": 0
+      },
+      "ab": 0,
+      "npm": 0,
+      "covered": 0,
+      "lastPush": "2026-12-14",
+      "firstCreated": "2026-12-14",
+      "delta": 0,
+      "avg": 63.5,
+      "topPlugin": "lazofvwupb-crypto/dsh-openrouter-quota",
+      "topStars": 0,
+      "topCat": "侧栏 / 工作区"
+    },
+    {
       "owner": "xutongxin1",
       "plugins": 2,
       "stars": 0,
@@ -379231,8 +379215,8 @@
       "grades": {
         "A": 0,
         "B": 0,
-        "C": 1,
-        "D": 0
+        "C": 0,
+        "D": 1
       },
       "ab": 0,
       "npm": 1,
@@ -379240,7 +379224,7 @@
       "lastPush": "2026-09-08",
       "firstCreated": "2026-09-08",
       "delta": 0,
-      "avg": 60,
+      "avg": 55,
       "topPlugin": "qvsix/dsh-antigravity-bridge",
       "topStars": 0,
       "topCat": "侧栏 / 工作区"
@@ -428428,6 +428412,27 @@
       "topCat": "其它"
     },
     {
+      "owner": "fengpei666",
+      "plugins": 1,
+      "stars": 0,
+      "grades": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "ab": 0,
+      "npm": 0,
+      "covered": 0,
+      "lastPush": "2026-11-21",
+      "firstCreated": "2026-11-14",
+      "delta": 0,
+      "avg": 71,
+      "topPlugin": "fengpei666/dsh-card-panel",
+      "topStars": 0,
+      "topCat": "其它"
+    },
+    {
       "owner": "kuznecov-anatoliy",
       "plugins": 1,
       "stars": 0,
@@ -435982,7 +435987,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-21",
       "delta": 0,
-      "avg": 59,
+      "avg": 54,
       "topPlugin": "Mr-carp-86/dsh-plugin-sidebar-balance",
       "topStars": 0,
       "topCat": "侧栏 / 工作区"
@@ -437137,7 +437142,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-21",
       "delta": 0,
-      "avg": 67,
+      "avg": 62,
       "topPlugin": "TNTChinaAAA/dsh-prompt-inject",
       "topStars": 0,
       "topCat": "工具 / 效率"
@@ -437317,8 +437322,8 @@
       "grades": {
         "A": 0,
         "B": 0,
-        "C": 1,
-        "D": 0
+        "C": 0,
+        "D": 1
       },
       "ab": 0,
       "npm": 0,
@@ -437326,7 +437331,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-21",
       "delta": 0,
-      "avg": 61,
+      "avg": 56,
       "topPlugin": "voidwrathhh/dsh-tao-prompt",
       "topStars": 0,
       "topCat": "文件浏览 / 预览"
@@ -437788,7 +437793,7 @@
       "lastPush": "2026-11-21",
       "firstCreated": "2026-11-20",
       "delta": 0,
-      "avg": 69,
+      "avg": 64,
       "topPlugin": "fubenhao/dsh-office-magic-box",
       "topStars": 0,
       "topCat": "其它"
@@ -458132,7 +458137,7 @@
       "count": 41168,
       "at": "2026-12-21T01:08:31.339Z"
     },
-    "candidates": 42354,
+    "candidates": 42365,
     "candidatesByWeek": {
       "2020-03-23": 2,
       "2017-12-11": 1,
@@ -458249,7 +458254,7 @@
       "2026-11-30": 1600,
       "2026-12-07": 1335,
       "2026-12-14": 2125,
-      "2026-12-21": 62,
+      "2026-12-21": 73,
       "2025-08-04": 1,
       "2022-07-18": 1,
       "2025-10-20": 2,
