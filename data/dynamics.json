@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-28T02:35:46.816Z",
+  "fetchedAt": "2026-12-28T04:18:17.496Z",
   "dsh": {
     "repo": "deepseek-ai/DeepSeek-Harness",
-    "stars": 301235,
-    "forks": 37973,
+    "stars": 301297,
+    "forks": 37984,
     "pushed_at": "2026-12-26T16:13:33Z",
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "releases": [
@@ -144,8 +144,8 @@
   "platform": [
     {
       "repo": "deepseek-ai/DeepSeek-V3",
-      "stars": 105071,
-      "forks": 16729,
+      "stars": 105075,
+      "forks": 16730,
       "pushed_at": "2025-08-28T03:24:37Z",
       "description": "",
       "latestRelease": {
@@ -161,8 +161,8 @@
     },
     {
       "repo": "deepseek-ai/DeepSeek-R1",
-      "stars": 92113,
-      "forks": 11646,
+      "stars": 92114,
+      "forks": 11647,
       "pushed_at": "2025-06-27T08:35:54Z",
       "description": "",
       "latestRelease": {
@@ -186,7 +186,7 @@
     },
     {
       "repo": "deepseek-ai/DeepInfer",
-      "stars": 28268,
+      "stars": 28271,
       "forks": 3573,
       "pushed_at": "2026-12-16T04:18:04Z",
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
@@ -194,7 +194,7 @@
     },
     {
       "repo": "deepseek-ai/dsh-superagent-prototype",
-      "stars": 25818,
+      "stars": 25820,
       "forks": 3298,
       "pushed_at": "2026-11-03T09:29:14Z",
       "description": "Towards a More Autonomous Agent System",
@@ -210,7 +210,7 @@
     },
     {
       "repo": "deepseek-ai/DeepSeek-OCR",
-      "stars": 24284,
+      "stars": 24283,
       "forks": 2225,
       "pushed_at": "2026-01-27T03:45:14Z",
       "description": "Contexts Optical Compression",
@@ -298,13 +298,14 @@
   ],
   "compatSignal": {
     "distTags": {
-      "alpha": "0.3.0-alpha.1",
-      "latest": "0.3.0-rc.4",
-      "next": "0.3.0-rc.4"
+      "latest": "0.4.0-rc.1",
+      "alpha": "0.4.0-alpha.3",
+      "next": "0.4.0-rc.1",
+      "stage": "0.0.0-stage.1"
     },
-    "pluginsProbed": 12542,
-    "declaringEngines": 4706,
-    "declaringPeers": 6191
+    "pluginsProbed": 13291,
+    "declaringEngines": 5377,
+    "declaringPeers": 6404
   },
   "note": "只含可观测公开信号（releases / dist-tags / repo 活动 / API 模型清单），不含新闻舆情；DeepSeek 模型发布可能先在官网/HuggingFace（GitHub 仓库动态自动纳入，API 模型经 /models 端点探测）。rc 兼容雷达 v0 依赖契约字段声明率，见 /about。"
 }
